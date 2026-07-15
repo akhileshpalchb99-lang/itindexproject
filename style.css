@@ -2,100 +2,270 @@
 margin:0;
 padding:0;
 box-sizing:border-box;
-font-family:Arial,sans-serif;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
 }
 
 body{
-background:#f4f4f4;
+background:#07111f;
+color:#fff;
 }
 
 header{
-background:#0d47a1;
-padding:15px;
-}
-
-nav{
 display:flex;
 justify-content:space-between;
 align-items:center;
-color:white;
+padding:20px 8%;
+background:#0b1b33;
+position:sticky;
+top:0;
+z-index:1000;
+box-shadow:0 5px 15px rgba(0,0,0,.4);
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#fff;
+}
+
+.logo span{
+color:#00d4ff;
 }
 
 nav ul{
 display:flex;
 list-style:none;
+gap:30px;
 }
 
-nav ul li{
-margin-left:20px;
-}
-
-nav a{
-color:white;
+nav ul li a{
+color:#fff;
 text-decoration:none;
+font-weight:500;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#00d4ff;
+}
+
+.menu-btn{
+display:none;
+font-size:28px;
+cursor:pointer;
 }
 
 .hero{
 height:90vh;
 display:flex;
-flex-direction:column;
 justify-content:center;
 align-items:center;
-background:linear-gradient(#0d47a1,#1565c0);
-color:white;
 text-align:center;
+padding:40px;
+background:linear-gradient(135deg,#0f172a,#081120,#002244);
 }
 
 .hero h1{
-font-size:50px;
+font-size:60px;
+margin-bottom:20px;
 }
 
 .hero p{
-margin:20px;
+max-width:700px;
+margin:auto;
+font-size:18px;
+line-height:1.8;
+color:#d8d8d8;
 }
 
-button{
-padding:12px 30px;
-background:#ff9800;
-border:none;
-color:white;
-cursor:pointer;
-border-radius:5px;
+.btn{
+display:inline-block;
+margin-top:35px;
+padding:15px 40px;
+background:#00d4ff;
+color:#000;
+text-decoration:none;
+font-weight:bold;
+border-radius:40px;
+transition:.4s;
+}
+
+.btn:hover{
+background:#fff;
+transform:translateY(-5px);
 }
 
 section{
-padding:60px;
+padding:80px 8%;
+}
+
+.title{
+text-align:center;
+margin-bottom:50px;
+}
+
+.title h2{
+font-size:40px;
+color:#00d4ff;
+}
+
+.about-box{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.box{
+background:#0f1d33;
+padding:35px;
+border-radius:15px;
+text-align:center;
+transition:.4s;
+}
+
+.box:hover{
+transform:translateY(-10px);
+background:#13284a;
+}
+
+.box i{
+font-size:45px;
+color:#00d4ff;
+margin-bottom:20px;
+}
+
+.box h3{
+margin-bottom:15px;
+}
+
+.course-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+}
+
+.course{
+background:#0f1d33;
+padding:30px;
+border-radius:15px;
+text-align:center;
+transition:.4s;
+border:1px solid transparent;
+}
+
+.course:hover{
+transform:translateY(-8px);
+border-color:#00d4ff;
+}
+
+.course i{
+font-size:50px;
+margin-bottom:20px;
+color:#00d4ff;
+}
+
+.course h3{
+margin-bottom:15px;
+}
+
+.feature-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+}
+
+.feature{
+background:#0f1d33;
+padding:25px;
+border-radius:15px;
 text-align:center;
 }
 
-.cards{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+.feature i{
+font-size:40px;
+color:#00d4ff;
+margin-bottom:15px;
+}
+
+form{
+max-width:700px;
+margin:auto;
+display:flex;
+flex-direction:column;
 gap:20px;
-margin-top:30px;
-}
-
-.card{
-background:white;
-padding:25px;
-border-radius:10px;
-box-shadow:0 5px 10px rgba(0,0,0,.2);
-transition:.3s;
-}
-
-.card:hover{
-transform:translateY(-10px);
 }
 
 input,textarea{
-width:80%;
-padding:12px;
-margin:10px;
+padding:15px;
+background:#10213b;
+border:none;
+border-radius:10px;
+color:#fff;
+font-size:16px;
+}
+
+textarea{
+height:150px;
+resize:none;
+}
+
+button{
+padding:15px;
+background:#00d4ff;
+border:none;
+border-radius:30px;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+background:#fff;
 }
 
 footer{
-background:#0d47a1;
-color:white;
-padding:20px;
+background:#08111f;
 text-align:center;
+padding:30px;
+margin-top:50px;
+}
+
+footer h2{
+color:#00d4ff;
+margin-bottom:10px;
+}
+
+footer p{
+margin:8px 0;
+color:#ccc;
+}
+
+@media(max-width:768px){
+
+header{
+padding:20px;
+}
+
+nav ul{
+display:none;
+}
+
+.menu-btn{
+display:block;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+.hero p{
+font-size:16px;
+}
+
+.title h2{
+font-size:32px;
+}
+
 }
