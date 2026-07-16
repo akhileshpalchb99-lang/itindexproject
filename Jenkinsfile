@@ -8,7 +8,7 @@ pipeline{
         }
         stage('Verify') {
             steps{
-                sh 'ls-la'
+                sh 'ls -la'
             }
         }
     }
