@@ -18,14 +18,14 @@ pipeline {
         stage('Deploy') {
             steps {
                 sh '''
-                rsync -av --delete ./ root@172.168.171.128:/var/lib/docker/volumes/apachevol/_data/
+                rsync -av --delete ./ root@192.168.171.128:/var/lib/docker/volumes/apachevol/_data/
                 '''
             }
         }
         stage('Verify Deployment') {
             steps {
                 sh '''
-                curl -f http://172.168.171.128:8080
+                curl -f http://192.168.171.128:8080
                 '''
             }
         }
